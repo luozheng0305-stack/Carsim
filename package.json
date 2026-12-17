@@ -1,0 +1,35 @@
+{
+  "name": "carsim-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CarSim 2022.1 MCP 服务器（stdio）：读写数据集、无 GUI 批处理仿真、CarSim-Simulink 联合仿真、GUI/动画编排",
+  "type": "module",
+  "bin": {
+    "carsim-mcp": "bin/carsim-mcp.mjs"
+  },
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "start": "node bin/carsim-mcp.mjs",
+    "test": "node --test",
+    "test:fast": "node --test \"test/**/*.test.mjs\"",
+    "test:handshake": "node test/mcp/handshake.mjs",
+    "test:mcp": "node --test \"test/mcp/**/*.test.mjs\"",
+    "test:core": "node --test \"test/core/**/*.test.mjs\"",
+    "test:gui": "node --test \"test/gui/**/*.test.mjs\"",
+    "test:cosim": "node --test \"test/cosim/**/*.test.mjs\""
+  },
+  "keywords": [
+    "carsim",
+    "mcp",
+    "simulink",
+    "vehicle-simulation"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

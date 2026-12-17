@@ -1,0 +1,5 @@
+PARSFILE B.par
+ALPHA 1 ; m ! first param
+CYCLE_PARAM 7
+# HASH_COMMENT 99
+* STAR_COMMENT 88

@@ -1,0 +1,7 @@
+{
+  "name": "carsim-mcp-gui-tests",
+  "private": true,
+  "type": "module",
+  "main": "all.mjs",
+  "description": "允许 `node --test test/gui` 直接运行整套 GUI 单测（Node 24 的 --test 不再展开目录参数，这里用 package.json main 指向聚合入口）。"
+}

@@ -1,0 +1,467 @@
+Run made by CarSim 2022.1 at 21:25 on December 13, 2026.
+
+Started with simfile: simfile.sim
+
+Include PARSFILE "C:\Users\luozh\Desktop\carsim_data\Runs\Run_moose_fwd50_50.par"
+Installed keywords into VS Solver for MODEL_LAYOUT I_I
+Include PARSFILE "Animator\Cameras\Camera_32ea6678-907c-4a10-af4b-b9431e3d2f8a.par"
+Include PARSFILE "Animator\Frames\Frame_d2b5165c-cec2-4d4b-a319-0d7cf12b8f0d.par"
+Used Dataset: Animator: Reference Frame; { Tracking: Vehicle } Vehicle X-Y-Z
+Used Dataset: Animator: Camera Setup; { Vehicle Reference } 13 Azm, 9 El, 18 m, No Yaw
+Include PARSFILE "Vehicles\Assembly\Vehicle_fwdmoose-0000-0000-0000-000000000000.par"
+Include PARSFILE "Steering\System2\StrSys2_25d9c47e-6437-40ab-9054-2134f14f0d2d.par"
+Include PARSFILE "Steering\Compliance\StrCmp_17157a8e-5641-490c-8805-31fd0e8a37d2.par"
+Used Dataset: Steering System: Compliance; Constant: Zero
+Include PARSFILE "Steering\KinematicsRack2\RkKin2_d6a5ef30-63cb-4ac2-a596-a7b9a02a1791.par"
+Used Dataset: Steering System: Kinematics for 2 Wheels (Rack & Pinion); { CS B-Class } B-Class, Hatchback
+Include PARSFILE "Steering\Str_FBoost\FBoost_93e2df28-9d34-4567-ba85-0c68dedbe5d2.par"
+Used Dataset: Steering: Power Assist Force; { B-Class } B-Class Hatchback, Not Spd Sens
+Include PARSFILE "Steering\Compliance\StrCmp_04155b90-303f-4e9a-b97c-a2f522ed3d2a.par"
+Used Dataset: Steering System: Compliance; { Linear } 0.001 deg/N-m
+Include PARSFILE "Steering\Str_Park_Trq2\TqPark2_0fd3af8d-ad58-4754-986f-7c15959e626b.par"
+Used Dataset: Steering: Parking Torque for 2 Wheels; { B-Class } B-Class Hatchback
+Used Dataset: Steering; { CS B-Class } B-Class, Hbk: Power, R&P
+Include PARSFILE "Suspensions\Kin_Indy\KinInd_74151e37-72c6-4592-aa45-2f4b19ad1152.par"
+Include PARSFILE "Suspensions\Dive\Dive_36ccca6d-bb82-4b12-b31e-e1aaa482edaa.par"
+Used Dataset: Suspension: Dive Angle (Caster Change); { Strut } Front Strut - Dive Angle
+Include PARSFILE "Suspensions\Longitudinal\SusX_35125851-77f6-44c6-bcb0-732d9aa828f0.par"
+Used Dataset: Suspension: Longitudinal Movement; { Strut } Front Strut -  Longitudinal Movement
+Include PARSFILE "Suspensions\Camber\Camber_31c8e63a-6ec9-4a2b-9249-56e8917ff02b.par"
+Used Dataset: Suspension: Camber Angle; { Strut } Front Strut - Camber Change
+Include PARSFILE "Suspensions\Lateral\LatJnc_c53ecfc6-5914-4478-97c7-9423e28aec52.par"
+Used Dataset: Suspension: Lateral Movement Due to Jounce; { Strut } Front Strut - Lateral Movement
+Include PARSFILE "Suspensions\Toe\Toe_cc41a91b-7a42-4fa0-8a4b-cc010aca587f.par"
+Used Dataset: Suspension: Toe Angle; { Strut } Front Strut - Toe Angle
+Include PARSFILE "Suspensions\Dive\Dive_36ccca6d-bb82-4b12-b31e-e1aaa482edaa.par"
+Used Dataset: Suspension: Dive Angle (Caster Change); { Strut } Front Strut - Dive Angle
+Include PARSFILE "Suspensions\Longitudinal\SusX_35125851-77f6-44c6-bcb0-732d9aa828f0.par"
+Used Dataset: Suspension: Longitudinal Movement; { Strut } Front Strut -  Longitudinal Movement
+Include PARSFILE "Suspensions\Camber\Camber_31c8e63a-6ec9-4a2b-9249-56e8917ff02b.par"
+Used Dataset: Suspension: Camber Angle; { Strut } Front Strut - Camber Change
+Include PARSFILE "Suspensions\Lateral\LatJnc_c53ecfc6-5914-4478-97c7-9423e28aec52.par"
+Used Dataset: Suspension: Lateral Movement Due to Jounce; { Strut } Front Strut - Lateral Movement
+Include PARSFILE "Suspensions\Toe\Toe_cc41a91b-7a42-4fa0-8a4b-cc010aca587f.par"
+Used Dataset: Suspension: Toe Angle; { Strut } Front Strut - Toe Angle
+Used Dataset: Suspension: Independent System Kinematics; { B-Class } B-Class, Hatchback - Front
+Include PARSFILE "Suspensions\Compliance\CmpInd_75f33e4d-a05c-47e1-a809-10c0d59b38de.par"
+Include PARSFILE "Suspensions\Shocks\Shock_06339072-ca43-46c4-af82-ec3bf59d6ffc.par"
+Used Dataset: Suspension: Shock Absorber; { Passenger Car } Big Car
+Include PARSFILE "Suspensions\Jounce_Rebound\JncReb_a149b76b-e734-43ee-b840-d0fd8769d993.par"
+Used Dataset: Suspension: Jounce and Rebound Stops; { Jounce Range: 50 mm to 99 mm } +70 mm / -50 mm
+Include PARSFILE "Suspensions\Shocks\Shock_06339072-ca43-46c4-af82-ec3bf59d6ffc.par"
+Used Dataset: Suspension: Shock Absorber; { Passenger Car } Big Car
+Include PARSFILE "Suspensions\Jounce_Rebound\JncReb_a149b76b-e734-43ee-b840-d0fd8769d993.par"
+Used Dataset: Suspension: Jounce and Rebound Stops; { Jounce Range: 50 mm to 99 mm } +70 mm / -50 mm
+Include PARSFILE "Suspensions\Aux_Roll\AuxMx_35e6aeae-9235-4927-93cb-6251c58441d1.par"
+Used Dataset: Suspension: Auxiliary Roll Moment; { Linear } Linear: 384 N-m/deg
+Used Dataset: Suspension: Independent Compliance, Springs, and Dampers; { B-Class } B-Class, Hatchback - Front
+Include PARSFILE "Tires\Tire\Tire_a5ad5d04-56d9-405d-aa0f-3498fe3c8f31.par"
+Include PARSFILE "Animator\STL_Groups\ShpGrp_27c591f4-b392-4dda-bdc3-c1e97b86f0f5.par"
+Include PARSFILE "Animator\STL\Shape_b54ddb18-10e4-4787-b570-f358b7c20e39.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Tire
+Include PARSFILE "Animator\STL\Shape_b8cfbea3-cf74-4924-9d45-f9b0374ebc09.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Wheel
+Include PARSFILE "Animator\STL\Shape_05464ee2-1bc0-4a83-ac1f-07f41e4809be.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Stripe
+Used Dataset: Animator: Shape Assembly; { Tires } 205/60 R14
+Include PARSFILE "Tires\Mz\TireMz_252ff4ea-8385-4909-a1d8-aba950fe4eff.par"
+Used Dataset: Tire: Aligning Moment; { Touring Tires } 185/65 R15 (SAE)
+Include PARSFILE "Tires\Fy\TireFy_5f7799b4-7395-47c3-ba22-21f52a15dc2d.par"
+Used Dataset: Tire: Lateral Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Fx\TireFx_69377a8e-4e90-4d23-981e-4ec37f1913e8.par"
+Used Dataset: Tire: Longitudinal Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Camber_Thrust\CamStiff_9fadad33-a832-4e17-8456-afae4628e59e.par"
+Used Dataset: Tire: Camber Thrust Coefficient; { Touring Tires } 185/65 R15
+Used Dataset: Tire; { Touring Tires } R=287mm for Hybrid Evaluation
+Include PARSFILE "Tires\Tire\Tire_a5ad5d04-56d9-405d-aa0f-3498fe3c8f31.par"
+Include PARSFILE "Animator\STL_Groups\ShpGrp_27c591f4-b392-4dda-bdc3-c1e97b86f0f5.par"
+Include PARSFILE "Animator\STL\Shape_b54ddb18-10e4-4787-b570-f358b7c20e39.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Tire
+Include PARSFILE "Animator\STL\Shape_b8cfbea3-cf74-4924-9d45-f9b0374ebc09.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Wheel
+Include PARSFILE "Animator\STL\Shape_05464ee2-1bc0-4a83-ac1f-07f41e4809be.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Stripe
+Used Dataset: Animator: Shape Assembly; { Tires } 205/60 R14
+Include PARSFILE "Tires\Mz\TireMz_252ff4ea-8385-4909-a1d8-aba950fe4eff.par"
+Used Dataset: Tire: Aligning Moment; { Touring Tires } 185/65 R15 (SAE)
+Include PARSFILE "Tires\Fy\TireFy_5f7799b4-7395-47c3-ba22-21f52a15dc2d.par"
+Used Dataset: Tire: Lateral Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Fx\TireFx_69377a8e-4e90-4d23-981e-4ec37f1913e8.par"
+Used Dataset: Tire: Longitudinal Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Camber_Thrust\CamStiff_9fadad33-a832-4e17-8456-afae4628e59e.par"
+Used Dataset: Tire: Camber Thrust Coefficient; { Touring Tires } 185/65 R15
+Used Dataset: Tire; { Touring Tires } R=287mm for Hybrid Evaluation
+Include PARSFILE "Suspensions\Kin_Indy\KinInd_49a0d2c0-088d-44d0-8dd5-3656c3b35c27.par"
+Include PARSFILE "Suspensions\Longitudinal\SusX_e3f77dbd-5cb0-44bf-93cc-55b9d64b4fcc.par"
+Used Dataset: Suspension: Longitudinal Movement; { 5-Link Rear } Rear 5-Link - Longitudinal Movement
+Include PARSFILE "Suspensions\Camber\Camber_5362347d-a2fe-48dc-a2b8-c7e05be1078c.par"
+Used Dataset: Suspension: Camber Angle; { 5-Link Rear } Rear 5-Link - Camber Change
+Include PARSFILE "Suspensions\Lateral\LatJnc_9c40fac2-9372-4ba7-a351-6bbc84d4a87e.par"
+Used Dataset: Suspension: Lateral Movement Due to Jounce; { 5-Link Rear } Rear 5-Link - Lateral Movement
+Include PARSFILE "Suspensions\Toe\Toe_c758daa6-a546-495a-878e-3ce95045fce1.par"
+Used Dataset: Suspension: Toe Angle; { 5-Link Rear } Rear 5-Link - Toe Change
+Include PARSFILE "Suspensions\Longitudinal\SusX_e3f77dbd-5cb0-44bf-93cc-55b9d64b4fcc.par"
+Used Dataset: Suspension: Longitudinal Movement; { 5-Link Rear } Rear 5-Link - Longitudinal Movement
+Include PARSFILE "Suspensions\Camber\Camber_5362347d-a2fe-48dc-a2b8-c7e05be1078c.par"
+Used Dataset: Suspension: Camber Angle; { 5-Link Rear } Rear 5-Link - Camber Change
+Include PARSFILE "Suspensions\Lateral\LatJnc_9c40fac2-9372-4ba7-a351-6bbc84d4a87e.par"
+Used Dataset: Suspension: Lateral Movement Due to Jounce; { 5-Link Rear } Rear 5-Link - Lateral Movement
+Include PARSFILE "Suspensions\Toe\Toe_c758daa6-a546-495a-878e-3ce95045fce1.par"
+Used Dataset: Suspension: Toe Angle; { 5-Link Rear } Rear 5-Link - Toe Change
+Used Dataset: Suspension: Independent System Kinematics; { B-Class } B-Class, Hatchback - Rear
+Include PARSFILE "Suspensions\Compliance\CmpInd_de979640-7f0d-460e-8a33-c60537f41e3d.par"
+Include PARSFILE "Suspensions\Shocks\Shock_06339072-ca43-46c4-af82-ec3bf59d6ffc.par"
+Used Dataset: Suspension: Shock Absorber; { Passenger Car } Big Car
+Include PARSFILE "Suspensions\Jounce_Rebound\JncReb_96afcc39-5188-4e82-aa5a-164ead34c04f.par"
+Used Dataset: Suspension: Jounce and Rebound Stops; { Jounce Range: 50 mm to 99 mm } +60 mm / -40 mm
+Include PARSFILE "Suspensions\Shocks\Shock_06339072-ca43-46c4-af82-ec3bf59d6ffc.par"
+Used Dataset: Suspension: Shock Absorber; { Passenger Car } Big Car
+Include PARSFILE "Suspensions\Jounce_Rebound\JncReb_96afcc39-5188-4e82-aa5a-164ead34c04f.par"
+Used Dataset: Suspension: Jounce and Rebound Stops; { Jounce Range: 50 mm to 99 mm } +60 mm / -40 mm
+Include PARSFILE "Suspensions\Aux_Roll\AuxMx_071374ca-01d7-41fc-9780-36167f9d7948.par"
+Used Dataset: Suspension: Auxiliary Roll Moment; { Linear } Linear: 251 N-m/deg
+Used Dataset: Suspension: Independent Compliance, Springs, and Dampers; { B-Class } B-Class, Hatchback - Rear
+Include PARSFILE "Tires\Tire\Tire_a5ad5d04-56d9-405d-aa0f-3498fe3c8f31.par"
+Include PARSFILE "Animator\STL_Groups\ShpGrp_27c591f4-b392-4dda-bdc3-c1e97b86f0f5.par"
+Include PARSFILE "Animator\STL\Shape_b54ddb18-10e4-4787-b570-f358b7c20e39.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Tire
+Include PARSFILE "Animator\STL\Shape_b8cfbea3-cf74-4924-9d45-f9b0374ebc09.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Wheel
+Include PARSFILE "Animator\STL\Shape_05464ee2-1bc0-4a83-ac1f-07f41e4809be.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Stripe
+Used Dataset: Animator: Shape Assembly; { Tires } 205/60 R14
+Include PARSFILE "Tires\Mz\TireMz_252ff4ea-8385-4909-a1d8-aba950fe4eff.par"
+Used Dataset: Tire: Aligning Moment; { Touring Tires } 185/65 R15 (SAE)
+Include PARSFILE "Tires\Fy\TireFy_5f7799b4-7395-47c3-ba22-21f52a15dc2d.par"
+Used Dataset: Tire: Lateral Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Fx\TireFx_69377a8e-4e90-4d23-981e-4ec37f1913e8.par"
+Used Dataset: Tire: Longitudinal Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Camber_Thrust\CamStiff_9fadad33-a832-4e17-8456-afae4628e59e.par"
+Used Dataset: Tire: Camber Thrust Coefficient; { Touring Tires } 185/65 R15
+Used Dataset: Tire; { Touring Tires } R=287mm for Hybrid Evaluation
+Include PARSFILE "Tires\Tire\Tire_a5ad5d04-56d9-405d-aa0f-3498fe3c8f31.par"
+Include PARSFILE "Animator\STL_Groups\ShpGrp_27c591f4-b392-4dda-bdc3-c1e97b86f0f5.par"
+Include PARSFILE "Animator\STL\Shape_b54ddb18-10e4-4787-b570-f358b7c20e39.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Tire
+Include PARSFILE "Animator\STL\Shape_b8cfbea3-cf74-4924-9d45-f9b0374ebc09.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Wheel
+Include PARSFILE "Animator\STL\Shape_05464ee2-1bc0-4a83-ac1f-07f41e4809be.par"
+Used Dataset: Animator: Shape File Link; { Common Vehicle Assets: Tires } 205/60 R14: Stripe
+Used Dataset: Animator: Shape Assembly; { Tires } 205/60 R14
+Include PARSFILE "Tires\Mz\TireMz_252ff4ea-8385-4909-a1d8-aba950fe4eff.par"
+Used Dataset: Tire: Aligning Moment; { Touring Tires } 185/65 R15 (SAE)
+Include PARSFILE "Tires\Fy\TireFy_5f7799b4-7395-47c3-ba22-21f52a15dc2d.par"
+Used Dataset: Tire: Lateral Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Fx\TireFx_69377a8e-4e90-4d23-981e-4ec37f1913e8.par"
+Used Dataset: Tire: Longitudinal Force; { Touring Tires } 185/65 R15
+Include PARSFILE "Tires\Camber_Thrust\CamStiff_9fadad33-a832-4e17-8456-afae4628e59e.par"
+Used Dataset: Tire: Camber Thrust Coefficient; { Touring Tires } 185/65 R15
+Used Dataset: Tire; { Touring Tires } R=287mm for Hybrid Evaluation
+Include PARSFILE "Vehicles\Sprung_Mass\SprMass_fdecbebf-859b-4b9d-beff-920bee8c258d.par"
+Used Dataset: Vehicle: Sprung Mass; { B-Class } B-Class, Hatchback w/Hybrid Powertrain
+Include PARSFILE "Aerodynamics\Aero_Main\Aero_db988a1d-4f04-40ca-b2eb-75902adea4ca.par"
+Include PARSFILE "Aerodynamics\Aero_Fx\AirCFx_67b7c1a5-2eb8-4548-b585-873fbb86b674.par"
+Used Dataset: Aerodynamics: Fx (Drag) Coef. vs. Aero Slip; { Spline Interpolation } Spline: 0.30 at 0 deg.
+Include PARSFILE "Aerodynamics\Aero_Fy\AirCFy_fdb1d5b6-475a-4d35-bfcc-b2b05bed2d67.par"
+Used Dataset: Aerodynamics: Fy (Side Force) Coef. vs. Aero Slip; { Spline Interpolation } Spline: 2 at 90 deg.
+Include PARSFILE "Aerodynamics\Aero_Fz\AirCFz_181dc205-db9c-4a33-a480-7f8380b96502.par"
+Used Dataset: Aerodynamics: Fz (Lift) Coef. vs. Aero Slip; { Spline Interpolation } Spline: 0.18 at 0 deg.
+Include PARSFILE "Aerodynamics\Aero_Mx\AirCMx_3f02edea-099a-450e-bb38-0cab04c7d554.par"
+Used Dataset: Aerodynamics: Mx (Roll Moment) Coef. vs. Aero Slip; { Spline Interpolation } Spline: 0.3 at 90 deg.
+Include PARSFILE "Aerodynamics\Aero_My\AirCMy_d0c39dc5-f1b1-477a-8422-5ef53720bcf1.par"
+Used Dataset: Aerodynamics: My (Pitch Moment) Coef. vs. Aero Slip; { Spline Interpolation } Spline: 0.15 at 0 deg.
+Include PARSFILE "Aerodynamics\Aero_Mz\AirCMz_8c859ffc-2eb2-44f3-8fa4-850e39efba8a.par"
+Used Dataset: Aerodynamics: Mz (Yaw Moment) Coef. vs. Aero Slip; { Spline Interpolation } Spline: 0.2 at 35 deg.
+Used Dataset: Aerodynamics: Basic; { B-Class } B-Class, Hatchback Aero
+Include PARSFILE "Powertrain\4wd\4WD_fwdmoose-0000-0000-0000-000000000000.par"
+WARNING: The keyword OPT_PT has been deprecated
+Include PARSFILE "Powertrain\HEV\HEV_d85b4cba-5206-4048-9418-d11f80dfd1d3.par"
+Include PARSFILE "Generic\tables\GenTab_b8250707-5e01-482b-831f-ba467902ab80.par"
+Used Dataset: Generic Table; { Powertrain (HEV) } Batt. charged resis. (15 milliohms)
+Include PARSFILE "Generic\tables\GenTab_a74df35c-ffa2-4e37-be5e-e6d47aa019fa.par"
+Used Dataset: Generic Table; { Powertrain (HEV) } Batt. discharged resis. (18 milliohms)
+Include PARSFILE "Generic\tables\GenTab_366b8224-2bfb-41c4-918b-7474b312a5e7.par"
+Used Dataset: Generic Table; { Powertrain (HEV) } Battery Open-Circuit Voltage
+Include PARSFILE "Generic\tables\GenTab_57897bd5-7281-4b69-adbf-bb33d8170e93.par"
+Used Dataset: Generic Table; { Powertrain (HEV) } Battery Max Capacity (Pure Electric)
+Used Dataset: Powertrain: Hybrid/Electric System; Electric Motors on Axles Powertrain Assy
+Include PARSFILE "Powertrain\HEV_PMC\PMC_6ae01742-2231-4526-8745-21786d28d0c8.par"
+Include PARSFILE "Generic\tables\GenTab_90d23e81-2c53-435f-8e2c-d6503354f720.par"
+Used Dataset: Generic Table; { Powertrain (HEV) } Driver Demand Power: Full Load 165 kW
+Used Dataset: Powertrain: Hybrid/Electric Power Management Control; Electric Power Manage.: Full Load 165kW
+Include PARSFILE "Powertrain\Centerdiff\XC_5b09b60f-239a-468d-b714-046e2f8d7af9.par"
+Used Dataset: Powertrain: Transfer Case; { Electric Motor Drive } EV eTransfer Case: 50/50, Gr. 1.0
+Include PARSFILE "Powertrain\Frontdiff\DiffF_4688d8c7-78b5-4179-81a4-29c69561aeea.par"
+Include PARSFILE "Powertrain\Motor\MMotor_4421345e-54e3-46f9-91d4-073aaadaf229.par"
+Include PARSFILE "Generic\tables\GenTab_5b8c0469-aae6-4203-af41-03e86e82d3cb.par"
+Used Dataset: Generic Table; { Powertrain (HEV) } Motor efficiency
+Used Dataset: Powertrain: Electric Motor Torque; { Electric Motor } Max. Output 152.5 N-m
+Used Dataset: Powertrain: Front Differential; { Electric Motor Drive (20 kW) } EV Open Diff.: Gear Ratio 3.905:1
+Include PARSFILE "Powertrain\Reardiff\DiffR_fwdmoose-0000-0000-0000-000000000000.par"
+Include PARSFILE "Powertrain\Motor\MMotor_zero00-0000-0000-0000-000000000000.par"
+Include PARSFILE "Generic\tables\GenTab_5b8c0469-aae6-4203-af41-03e86e82d3cb.par"
+Used Dataset: Generic Table; { Powertrain (HEV) } Motor efficiency
+Used Dataset: Powertrain: Electric Motor Torque; { Electric Motor } Zero Torque (FWD Conversion)
+Used Dataset: Powertrain: Rear Differential; { Electric Motor Drive (none) } EV Open Diff.: No Motor (FWD)
+Used Dataset: Powertrain: 4-Wheel Drive; { Electric: 20kW x1 (FWD Conversion) } 20kW x1 Front, Electric FWD, 3.905 Ratio
+Include PARSFILE "Brakes\4W_System\Brk4W_2276dc13-2698-4949-b4a6-c2745f75552b.par"
+Include PARSFILE "Brakes\Proportioning\BrkProp_d1eb5377-7474-4adb-9964-e4c13ba2d700.par"
+Used Dataset: Brakes: Proportioning / Limiting Valve; Zero Brake Pressure
+Include PARSFILE "Brakes\Proportioning\BrkProp_d1eb5377-7474-4adb-9964-e4c13ba2d700.par"
+Used Dataset: Brakes: Proportioning / Limiting Valve; Zero Brake Pressure
+Used Dataset: Brakes: Four-Wheel System; { B-Class } Hatchback: M/C Press, No ABS or Rr bk
+Include PARSFILE "Animator\Vehicles\AniVeh_744dc54f-cca9-4d31-8bee-3535b6477b13.par"
+Include PARSFILE "Animator\STL_Groups\ShpGrp_c1d67987-6215-467c-8aa3-50de109bb2e0.par"
+Include PARSFILE "Animator\STL\Shape_41641ba7-b7ec-4d71-9c10-0b2647da8d42.par"
+Used Dataset: Animator: Shape File Link; { Cars: B-Class } Hatchback: Body
+Include PARSFILE "Animator\STL\Shape_9ed0881d-f31e-4a87-9ea1-8bf68d266c20.par"
+Used Dataset: Animator: Shape File Link; { Cars: B-Class } Hatchback: Driver (Caucasian Male)
+Used Dataset: Animator: Shape Assembly; { Passenger Cars } B-Class Hatchback
+Include PARSFILE "Animator\STL\Shape_3aeeb897-9a31-4505-b8c1-8da3543bbedb.par"
+Used Dataset: Animator: Shape File Link; { Cars: B-Class } Hatchback: Brake Lights
+Include PARSFILE "Animator\STL\Shape_7edc5cc8-42f0-4737-b50a-18c55783dc28.par"
+Used Dataset: Animator: Shape File Link; { Cars: B-Class } Hatchback: Reverse Lights
+Used Dataset: Animator: Vehicles and Sensor Targets; { B-Class } B-Class, Hatchback
+Used Dataset: Vehicle: Assembly; { B-Class } B-Class, Hbk: Electric FWD, Regen Brk
+Include PARSFILE "Procedures\Proc_moose_fwd50_50.par"
+Include PARSFILE "Control\Driver\StrDM_240ab0c6-f4ca-4ce5-93a1-887225968d3c.par"
+Used Dataset: Control: Steering by the Closed-loop Driver Model; { Vehicle Dynamics Tests } Double Lane Change - Tight
+Include PARSFILE "Control\Braking\PbkCon_bf4961f4-c4cf-4b18-a8f7-5f65e31ecd3f.par"
+Used Dataset: Control: Braking MC Pressure (Open Loop); { Constant } Constant: 0 MPa
+Include PARSFILE "Roads\3D_Road\Road_20acdffb-81f3-4ae3-9c6f-cdbfe0db69fc.par"
+Include PARSFILE "Roads\BuilderSegment\RoadSeg_299f5dd8-31b0-44f2-9251-eaaf215df33c.par"
+ Straight East <Straight>
+Used Dataset: Path: Segment Builder; { Straight } Straight East
+Include PARSFILE "Roads\Friction\RdMu_c76da67c-023e-4846-8c8d-53dcbf5d90e0.par"
+Used Dataset: Road: Friction Map, S-L Grid; { Split Mu } Mu = 0.5 Test Pad; 0.85 Everywhere Else
+Include PARSFILE "Roads\Shapes\RdShape_2f5b6258-9f6b-4935-81c9-67d5b8071680.par"
+Used Dataset: Road: Animator Surface Shapes; { Roads } DLC Road (Low Mu Surface)
+Include PARSFILE "Animator\Groups\Group_4ccae742-4649-427a-8871-7b3629a730a2.par"
+Include PARSFILE "Animator\Frames\Frame_8761c9b6-c784-4d2d-b8bc-72683578e773.par"
+Used Dataset: Animator: Reference Frame; { Tracking: Vehicle } Skybox (Vehicle X-Y-Z)
+Include PARSFILE "Animator\STL\Shape_6d5f4980-0cdc-4aa2-841c-f127e1b02f97.par"
+Used Dataset: Animator: Shape File Link; { Environment: Sky Boxes } Partly Cloudy Sky
+Include PARSFILE "Animator\STL\Shape_8747e07e-81f8-4899-bd41-ca6921d43beb.par"
+Used Dataset: Animator: Shape File Link; { Environment: Land Bowls } Light Grass
+Used Dataset: Animator: Group; { Environment Spheres } Partly Cloudy Sky with Light Grass
+Include PARSFILE "Roads\AniGroup\AniRep_83243136-f403-47ba-9392-53e7ad8c2190.par"
+Used Dataset: Road: Animator Repeated Object; { Cones } DLC Cones
+Include PARSFILE "Roads\AniGroup\AniRep_4d17b50f-122e-4db4-984d-68640daf38b7.par"
+Used Dataset: Road: Animator Repeated Object; { Trees } Trees (-100, 400)
+Include PARSFILE "Roads\3D_Road\Road_20acdffb-81f3-4ae3-9c6f-cdbfe0db69fc.ani"
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_779f3bdc-916c-4cf1-af00-e21db3ccca79.par"
+Used Dataset: Animator: Shape File Link; { Environment: Props (2 of 2) } Traffic Cone
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Include PARSFILE "Animator\STL\Shape_a1860187-937f-4a26-bbf6-484e7ce439e3.par"
+Used Dataset: Animator: Shape File Link; { Environment: Trees } Elm: Summer, Small
+Used Dataset: Road: 3D Surface (All Properties); { Flat Test Pads } DLC, Mu = 0.5
+Include PARSFILE "Generic\Group\GenGrp_c11e4bbe-5e3a-4498-91a5-6c42d1db378a.par"
+Include PARSFILE "Animator\Arrows\Arrows_4e3feb5a-68cd-4d99-b6af-c725ceea66fe.par"
+Include PARSFILE "Animator\STL\Shape_121d1f5b-e0e1-4397-b1a3-9459bdc4d022.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (X-Axis)
+Include PARSFILE "Animator\STL\Shape_121d1f5b-e0e1-4397-b1a3-9459bdc4d022.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (X-Axis)
+Include PARSFILE "Animator\STL\Shape_121d1f5b-e0e1-4397-b1a3-9459bdc4d022.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (X-Axis)
+Include PARSFILE "Animator\STL\Shape_121d1f5b-e0e1-4397-b1a3-9459bdc4d022.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (X-Axis)
+Used Dataset: Animator: Wheel Arrows and Other Indicators; { Tire Force Arrows (2 Axles) } 2A - Fx Tire Force Arrows
+Include PARSFILE "Animator\Arrows\Arrows_94aef88b-f22e-4c93-b17a-72a15e42b3fb.par"
+Include PARSFILE "Animator\STL\Shape_adff5bc7-5cc6-40c6-8119-03dd91486a9c.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Y-Axis)
+Include PARSFILE "Animator\STL\Shape_adff5bc7-5cc6-40c6-8119-03dd91486a9c.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Y-Axis)
+Include PARSFILE "Animator\STL\Shape_adff5bc7-5cc6-40c6-8119-03dd91486a9c.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Y-Axis)
+Include PARSFILE "Animator\STL\Shape_adff5bc7-5cc6-40c6-8119-03dd91486a9c.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Y-Axis)
+Used Dataset: Animator: Wheel Arrows and Other Indicators; { Tire Force Arrows (2 Axles) } 2A - Fy Tire Force Arrows
+Include PARSFILE "Animator\Arrows\Arrows_f2c29d4b-df79-4c67-b153-729d3f552770.par"
+Include PARSFILE "Animator\STL\Shape_252e3627-824b-46c7-8ec4-f437c8cdcf34.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Z-Axis)
+Include PARSFILE "Animator\STL\Shape_252e3627-824b-46c7-8ec4-f437c8cdcf34.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Z-Axis)
+Include PARSFILE "Animator\STL\Shape_252e3627-824b-46c7-8ec4-f437c8cdcf34.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Z-Axis)
+Include PARSFILE "Animator\STL\Shape_252e3627-824b-46c7-8ec4-f437c8cdcf34.par"
+Used Dataset: Animator: Shape File Link; { Geometric Shapes: Arrows } 3D Pyramid: Tail Org (Z-Axis)
+Used Dataset: Animator: Wheel Arrows and Other Indicators; { Tire Force Arrows (2 Axles) } 2A - Fz Tire Force Arrows
+Used Dataset: Generic Data Group; { Tire Force Arrows } 2 Axle - Fx, Fy, Fz
+Include PARSFILE "Plot\Setup\Plot_315ea46e-b7b6-40d8-84de-a7ef2624a470.par"
+Include PARSFILE "Plot\Format\PlotFmt_33e2becb-9fc8-474d-a6bb-685bf100d862.par"
+Used Dataset: Plot: Format; Default Plot Settings
+Used Dataset: Plot: Setup; { Tracking } Lateral Tracking vs. Station
+Include PARSFILE "Plot\Setup\Plot_076736e1-2cdd-49d5-8a36-d55940b011f0.par"
+Include PARSFILE "Plot\Format\PlotFmt_9c0da54c-ef5e-4a28-a4f7-2b9b79dcd98d.par"
+Used Dataset: Plot: Format; Lines without Symbols
+Used Dataset: Plot: Setup; { Steering } Steering: Handwheel Angle
+Include PARSFILE "Plot\Setup\Plot_57fbe53b-9356-4cb1-9fd0-29f3e70d3894.par"
+Include PARSFILE "Plot\Format\PlotFmt_33e2becb-9fc8-474d-a6bb-685bf100d862.par"
+Used Dataset: Plot: Format; Default Plot Settings
+Used Dataset: Plot: Setup; { Steering } Road Wheel Steer Angle - Front
+Include PARSFILE "Plot\Setup\Plot_3c5f8bac-e2f6-4ebc-ab48-a1828a269fd4.par"
+Include PARSFILE "Plot\Format\PlotFmt_33e2becb-9fc8-474d-a6bb-685bf100d862.par"
+Used Dataset: Plot: Format; Default Plot Settings
+Used Dataset: Plot: Setup; { Tire Kinematics } Slip Angles: Instant
+Include PARSFILE "Plot\Setup\Plot_8b22f20a-1297-43cf-9e59-a0b1d530d136.par"
+Include PARSFILE "Plot\Format\PlotFmt_9c0da54c-ef5e-4a28-a4f7-2b9b79dcd98d.par"
+Used Dataset: Plot: Format; Lines without Symbols
+Used Dataset: Plot: Setup; { Vehicle Motion } Lateral Accel. of CG's vs. Time
+Include PARSFILE "Plot\Setup\Plot_2865bd77-14b2-4e51-9c7f-3484aa98e979.par"
+Include PARSFILE "Plot\Format\PlotFmt_9c0da54c-ef5e-4a28-a4f7-2b9b79dcd98d.par"
+Used Dataset: Plot: Format; Lines without Symbols
+Used Dataset: Plot: Setup; { Vehicle Motion } Roll Angle of Sprung Masses vs. Time
+Include PARSFILE "Plot\Setup\Plot_310b0189-b08d-49fc-a484-ee359eb89744.par"
+Include PARSFILE "Plot\Format\PlotFmt_9c0da54c-ef5e-4a28-a4f7-2b9b79dcd98d.par"
+Used Dataset: Plot: Format; Lines without Symbols
+Used Dataset: Plot: Setup; { Vehicle Motion } Yaw Rate of Sprung Masses vs. Time
+Include PARSFILE "Plot\Setup\Plot_a146934a-339c-4983-9664-0f9749a0dfd6.par"
+Include PARSFILE "Plot\Format\PlotFmt_33e2becb-9fc8-474d-a6bb-685bf100d862.par"
+Used Dataset: Plot: Format; Default Plot Settings
+Used Dataset: Plot: Setup; { Tire Forces and Moments } Vertical Forces
+Used Dataset: Procedures; { Handling Testing } Moose FWD @ 50 km/h (Mu 0.50)
+ EV Moose fwd50_50 <AI Auto Simulation>
+Used Dataset: CarSim Run Control; { AI Auto Simulation } EV Moose fwd50_50
+
+Time to read input = 0.096127
+Function VOC_BATTERY_CARPET extrapolated (out of range HIGH) for XCOL = 40 C at T = 0
+
+Run started: CSV output file = C:\Users\luozh\Desktop\carsim_data\Results\Run_moose_fwd50_50\LastRun.csv
+
+Run stopped at t = 10. Stop time reached.
+
+Computational time ratio: RTIME = 0.0389052 (real time)/(simulation time)
+
